@@ -1,0 +1,21 @@
+#include<iostream>
+using namespace std;
+int main(){
+    cout<<"user id and password"<<endl;
+    string s="abc123";
+    string pass="12345";
+    string a,b;
+    
+    cout<<"enter user id:";
+    cin>>a;
+    if(a==s){
+        cout<<"enter ur password:";
+        cin>>b;
+        if(b==pass){
+            cout<<"Welcome to homepage!!!";
+        }
+    }else{
+        cout<<"user id doesnot exist";
+    }
+    return 0;
+}
