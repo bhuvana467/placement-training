@@ -1,0 +1,13 @@
+
+import java.util.*;
+class main{
+    
+    public static void main(String[] args){
+        System.out.print("temperature conversion\n\n");
+        Scanner input=new Scanner(System.in);
+        System.out.print("enter temperature in celsius:");
+        double temp=input.nextDouble();
+        double t=1.8*temp+32;
+        System.out.println("the converted temperature: "+t);
+    }
+}
