@@ -1,0 +1,21 @@
+import java.util.*;
+class main{
+    
+    public static void main(String[] args){
+        Scanner input=new Scanner(System.in);
+        System.out.print("STUDENT INFORMATION\n\n\n");
+        System.out.print("enter your name:");
+        String name=input.nextLine();
+        System.out.print("enter your register number:");
+        long regno=input.nextLong();
+        System.out.print("enter your roll number:");
+        int rollno=input.nextInt();
+        System.out.print("enter your cgpa(9.5):");
+        float mark=input.nextFloat();
+        System.out.print("enter your gender(F/M):");
+        char gender=input.next().charAt(0);
+        System.out.println("enter your mobile number:");
+        long number=input.nextLong();
+        System.out.print("\nthankyou for sharing your information :)");
+    }
+}
