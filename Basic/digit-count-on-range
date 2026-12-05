@@ -1,0 +1,27 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner x=new Scanner(System.in);
+        System.out.print("Enter the starting range:");
+        int n=x.nextInt();
+        System.out.println();
+        System.out.print("Enter the ending range:");
+        int m=x.nextInt();
+        System.out.println("enter the digit to count:");
+        int t=x.nextInt();
+        System.out.println();
+        int c=0,z;
+        for(int i=n;i<=m;i++){
+            int temp=i;
+            while(temp>0){
+                z=temp%10;
+                if(z==t){
+                    c+=1;
+                }
+                temp/=10;
+            }
+        }
+        System.out.println("the count of "+t+"is:"+c);
+        
+    }
+}
