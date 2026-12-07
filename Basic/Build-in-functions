@@ -1,0 +1,35 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner x=new Scanner(System.in);
+      System.out.println("enter the String:");
+      String s=x.nextLine();
+      System.out.println();
+      System.out.println("length of "+s+":"+s.length());
+      System.out.println("to find the Character at 3 index :"+s.charAt(2));
+      System.out.println("find substring :"+ s.substring(0,5));
+      System.out.println("to find if the string is empty :"+s.isEmpty());
+      System.out.println("to find if the string is blank :"+s.isBlank());
+      System.out.println("string starts with :"+s.startsWith("hello"));
+      System.out.println("to find the index: "+s.indexOf('W'));
+      char c=x.next().charAt(0);
+      System.out.println("to find if the string contains the :"+s.contains("ello"));
+      System.out.println("to find the lastindex of "+c+":"+s.lastIndexOf(c));
+      System.out.println("to finds if the string ends with <substring> :"+s.endsWith("world"));
+      System.out.print("enter the new string:");
+      String a=x.next();
+      System.out.println("check if 2 strings are equal:"+s.equals(a));
+      System.out.println("equalignore case:"+s.equalsIgnoreCase(a));
+      System.out.println("comapreTo:"+s.compareTo(a));
+      System.out.println("matches: "+s.matches(a));
+      System.out.println("UpperCase:"+s.toUpperCase());
+      System.out.println("Lowercase: "+s.toLowerCase());
+      System.out.println("trim: "+s.trim());
+      s=s.replace("World","everyone");
+      System.out.println("replace: "+s.replace("World","everyone"));
+      System.out.println("String:"+s);
+    
+
+    }
+}
